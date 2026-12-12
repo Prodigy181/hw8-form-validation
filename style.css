@@ -1,0 +1,72 @@
+/* Homework 8 — same palette as my portfolio: navy, green, light gray. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Roboto", Arial, sans-serif;
+  line-height: 1.6;
+  color: #f5f5f5;
+  background-color: #0b1f3a;
+}
+
+h1, h2 { font-family: "Courier New", monospace; line-height: 1.3; margin: 0 0 16px; }
+h1 { font-size: 1.5rem; color: #00c853; }
+h2 { font-size: 1.25rem; padding-bottom: 8px; border-bottom: 2px solid #ff6b6b; }
+a { color: #00c853; }
+
+header { padding: 32px 16px 24px; text-align: center; border-bottom: 4px solid #00c853; }
+header p { margin: 0; color: #cccccc; }
+main { max-width: 700px; margin: 0 auto; padding: 32px 16px; }
+section { margin-bottom: 48px; }
+footer { text-align: center; padding: 24px 16px; border-top: 2px solid #00c853; font-size: 0.875rem; color: #cccccc; }
+
+.skip-link {
+  position: absolute; left: 50%; transform: translate(-50%, -100%);
+  background: #00c853; color: #0b1f3a; padding: 8px 16px; font-weight: 700;
+  border-radius: 0 0 8px 8px; z-index: 100; text-decoration: none;
+}
+.skip-link:focus { transform: translate(-50%, 0); }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+/* Form */
+fieldset { border: 2px solid #00c853; border-radius: 8px; padding: 24px; margin: 0; min-width: 0; }
+legend { font-family: "Courier New", monospace; font-weight: 700; color: #00c853; padding: 0 8px; }
+.form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 20px; }
+.form-group label { font-weight: 700; font-size: 0.9rem; }
+.form-group input, .form-group textarea {
+  background: #12294a; color: #f5f5f5; border: 2px solid #f5f5f5; border-radius: 4px;
+  padding: 10px 12px; font-family: inherit; font-size: 1rem; width: 100%;
+}
+.form-group input:focus, .form-group textarea:focus {
+  outline: 3px solid #00c853; outline-offset: 2px; border-color: #00c853;
+}
+.form-group input[aria-invalid="true"], .form-group textarea[aria-invalid="true"] { border-color: #ff6b6b; }
+.error-msg { color: #ff6b6b; font-size: 0.875rem; font-weight: 700; }
+.error-msg[hidden] { display: none; }
+
+button[type="submit"] {
+  background: #00c853; color: #0b1f3a; border: none; border-radius: 4px;
+  padding: 12px 24px; font-size: 1rem; font-weight: 700; cursor: pointer;
+}
+button[type="submit"]:hover, button[type="submit"]:focus {
+  background: #f5f5f5; outline: 3px solid #00c853; outline-offset: 2px;
+}
+
+.success-msg {
+  background: #0b3d1f; color: #00c853; border: 2px solid #00c853;
+  border-radius: 6px; padding: 14px 18px; margin-bottom: 20px; font-weight: 700;
+}
+.success-msg[hidden] { display: none; }
+
+/* GitHub card */
+.placeholder { color: #cccccc; font-style: italic; }
+.gh-profile {
+  display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap;
+  background: #12294a; border-radius: 8px; padding: 20px; border-left: 4px solid #00c853;
+}
+.gh-avatar { width: 80px; height: 80px; border-radius: 50%; border: 2px solid #00c853; }
+.gh-stats { display: flex; gap: 16px; list-style: none; padding: 0; margin: 8px 0 0; }
