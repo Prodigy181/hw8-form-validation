@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Homework 8: an accessible contact form with JavaScript validation and a GitHub API fetch.">
+  <title>Homework 8: Form with Validation &amp; API Fetch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<header>
+  <h1>Homework 8: Form with Validation &amp; API Fetch</h1>
+  <p>Merlyn Garcia &middot; DEV 140 Web Development</p>
+</header>
+
+<main id="main-content">
+
+  <section id="contact">
+    <h2>Contact Form</h2>
+
+    <div id="form-success" class="success-msg" role="alert" tabindex="-1" hidden>
+      Thanks! Your message was sent successfully.
+    </div>
+
+    <form id="contact-form" novalidate>
+      <fieldset>
+        <legend>Send me a message</legend>
+
+        <div class="form-group">
+          <label for="name">Name <span aria-hidden="true">*</span><span class="sr-only">(required)</span></label>
+          <input type="text" id="name" name="name" autocomplete="name" required aria-required="true" aria-describedby="name-error">
+          <span id="name-error" class="error-msg" hidden></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email <span aria-hidden="true">*</span><span class="sr-only">(required)</span></label>
+          <input type="email" id="email" name="email" autocomplete="email" required aria-required="true" aria-describedby="email-error">
+          <span id="email-error" class="error-msg" hidden></span>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Subject <span aria-hidden="true">*</span><span class="sr-only">(required)</span></label>
+          <input type="text" id="subject" name="subject" required aria-required="true" aria-describedby="subject-error">
+          <span id="subject-error" class="error-msg" hidden></span>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message <span aria-hidden="true">*</span><span class="sr-only">(required)</span></label>
+          <textarea id="message" name="message" rows="5" required aria-required="true" aria-describedby="message-error"></textarea>
+          <span id="message-error" class="error-msg" hidden></span>
+        </div>
+
+        <button type="submit">Send Message</button>
+      </fieldset>
+    </form>
+  </section>
+
+  <section id="github">
+    <h2>Live Data: My GitHub Profile</h2>
+    <div id="github-card" aria-live="polite">
+      <p class="placeholder">Loading GitHub profile&hellip;</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 Merlyn Garcia &middot; Web Development</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
